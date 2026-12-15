@@ -339,277 +339,6 @@
   #hero-host svg #nav-cta-button { transition: transform 0.3s ease, filter 0.3s ease; cursor: pointer; }
   #hero-host svg #nav-cta-button:hover { fill: #2D6BB0; transform: translateY(-2px); filter: drop-shadow(0 4px 8px rgba(61, 135, 204, 0.3)); will-change: transform, filter; }
   
-  /* Floating Action Button (FAB) */
-  .fab-button {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #2D7DD2 0%, #48BC97 100%);
-    border: none;
-    box-shadow: 0 4px 20px rgba(45, 125, 210, 0.4);
-    cursor: pointer;
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-  }
-  
-  .fab-button:hover {
-    transform: scale(1.1);
-    box-shadow: 0 6px 28px rgba(45, 125, 210, 0.5);
-  }
-  
-  .fab-button:active {
-    transform: scale(0.95);
-  }
-  
-  .fab-icon {
-    width: 24px;
-    height: 24px;
-    stroke: #FFFFFF;
-    stroke-width: 2.5;
-    fill: none;
-  }
-  
-  /* Contact Modal */
-  .contact-modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(8px);
-    z-index: 2000;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-  }
-  
-  .contact-modal.active {
-    display: flex;
-    opacity: 1;
-  }
-  
-  .contact-modal-content {
-    background: #1A1A2E;
-    border-radius: 20px;
-    padding: 40px;
-    max-width: 800px;
-    width: 100%;
-    max-height: 90vh;
-    overflow-y: auto;
-    position: relative;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  
-  .modal-close {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-    color: rgba(255, 255, 255, 0.6);
-    transition: color 0.3s ease;
-  }
-  
-  .modal-close:hover {
-    color: #FFFFFF;
-  }
-  
-  .modal-close svg {
-    width: 24px;
-    height: 24px;
-  }
-  
-  .modal-heading {
-    font-family: 'Inter', sans-serif;
-    font-size: 32px;
-    font-weight: 700;
-    color: #FFFFFF;
-    margin: 0 0 12px 0;
-  }
-  
-  .modal-subheading {
-    font-family: 'Inter', sans-serif;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.6;
-    color: rgba(255, 255, 255, 0.7);
-    margin: 0 0 32px 0;
-  }
-  
-  .contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-  
-  .form-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-  }
-  
-  .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  
-  .form-group label {
-    font-family: 'Inter', sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    color: #FFFFFF;
-  }
-  
-  .required {
-    color: #FF6B6B;
-  }
-  
-  .optional {
-    color: rgba(255, 255, 255, 0.5);
-    font-weight: 400;
-  }
-  
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    font-family: 'Inter', sans-serif;
-    font-size: 15px;
-    padding: 12px 16px;
-    border: 1.5px solid rgba(255, 255, 255, 0.2);
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.05);
-    color: #FFFFFF;
-    outline: none;
-    transition: all 0.3s ease;
-  }
-  
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    border-color: rgba(45, 125, 210, 0.6);
-    background: rgba(255, 255, 255, 0.08);
-    box-shadow: 0 0 0 3px rgba(45, 125, 210, 0.1);
-  }
-  
-  .form-group textarea {
-    resize: vertical;
-    min-height: 100px;
-  }
-  
-  .checkbox-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
-  
-  .checkbox-label {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: 'Inter', sans-serif;
-    font-size: 14px;
-    color: rgba(255, 255, 255, 0.85);
-    cursor: pointer;
-    padding: 8px;
-    border-radius: 8px;
-    transition: background 0.2s ease;
-  }
-  
-  .checkbox-label:hover {
-    background: rgba(255, 255, 255, 0.05);
-  }
-  
-  .checkbox-label input[type="checkbox"] {
-    width: 20px;
-    height: 20px;
-    cursor: pointer;
-    accent-color: #2D7DD2;
-  }
-  
-  .form-submit {
-    background: linear-gradient(135deg, #2D7DD2 0%, #48BC97 100%);
-    border: none;
-    border-radius: 12px;
-    padding: 16px 32px;
-    font-family: 'Inter', sans-serif;
-    font-size: 18px;
-    font-weight: 600;
-    color: #FFFFFF;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-top: 8px;
-  }
-  
-  .form-submit:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(45, 125, 210, 0.4);
-  }
-  
-  .form-submit:active {
-    transform: translateY(0);
-  }
-  
-  /* Responsive Modal */
-  @media (max-width: 768px) {
-    .contact-modal-content {
-      padding: 30px 24px;
-      max-height: 95vh;
-    }
-    
-    .modal-heading {
-      font-size: 26px;
-    }
-    
-    .modal-subheading {
-      font-size: 14px;
-    }
-    
-    .form-row {
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-    
-    .checkbox-grid {
-      grid-template-columns: 1fr;
-    }
-    
-    .fab-button {
-      bottom: 20px;
-      right: 20px;
-      width: 56px;
-      height: 56px;
-    }
-  }
-  
-  @media (max-width: 480px) {
-    .contact-modal-content {
-      padding: 24px 20px;
-    }
-    
-    .modal-heading {
-      font-size: 24px;
-    }
-    
-    .form-submit {
-      font-size: 16px;
-      padding: 14px 24px;
-    }
-  }
-  
   /* CTA Button Hover Effects - will-change only on hover */
   #hero-host svg #cta-primary-button { transition: filter 0.3s ease, transform 0.3s ease; cursor: pointer; }
   #hero-host svg #cta-primary-button:hover { filter: brightness(1.1) drop-shadow(0 8px 16px rgba(61, 135, 204, 0.4)); transform: translateY(-3px); will-change: transform, filter; }
@@ -626,6 +355,290 @@
     .hit a:active { transform: scale(0.98); opacity: 0.9; }
     #hero-host svg #cta-primary-button:active,
     #hero-host svg #cta-secondary-button:active { transform: scale(0.98); }
+  }
+  
+  /* Contact Form Modal */
+  .contact-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px);
+    z-index: 10000;
+    overflow-y: auto;
+    padding: 40px 20px;
+  }
+  
+  .contact-modal-overlay.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .contact-modal {
+    background: #1A1A1A;
+    border-radius: 16px;
+    max-width: 800px;
+    width: 100%;
+    padding: 48px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: modalSlideIn 0.3s ease;
+  }
+  
+  @keyframes modalSlideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .contact-modal-close {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .contact-modal-close:hover {
+    color: #FFFFFF;
+  }
+  
+  .contact-modal-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin: 0 0 16px 0;
+    letter-spacing: -0.5px;
+  }
+  
+  .contact-modal-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 32px 0;
+  }
+  
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  
+  .form-group,
+  .form-group-full {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .form-group label,
+  .form-group-full label {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #FFFFFF;
+  }
+  
+  .required {
+    color: #FF6B6B;
+  }
+  
+  .optional {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .form-group-full input,
+  .form-group-full textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    padding: 12px 16px;
+    background: #0E0E0E;
+    border: 2px solid #333333;
+    border-radius: 8px;
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group-full input:focus,
+  .form-group-full textarea:focus {
+    outline: none;
+    border-color: #48BC97;
+    background: #1A1A1A;
+  }
+  
+  .form-group select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 40px;
+  }
+  
+  .checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+    transition: color 0.3s ease;
+  }
+  
+  .checkbox-label:hover {
+    color: #FFFFFF;
+  }
+  
+  .checkbox-label input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #48BC97;
+  }
+  
+  .form-group-full textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .contact-submit-btn {
+    background: linear-gradient(135deg, #2D7DD2 0%, #48BC97 100%);
+    border: none;
+    border-radius: 10px;
+    padding: 16px 32px;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 8px;
+  }
+  
+  .contact-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(45, 125, 210, 0.4);
+  }
+  
+  .contact-submit-btn:active {
+    transform: translateY(0);
+  }
+  
+  .form-success-message {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .form-success-message.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .form-success-message h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin: 0;
+  }
+  
+  .form-success-message p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+    max-width: 400px;
+  }
+  
+  /* Responsive Modal */
+  @media (max-width: 768px) {
+    .contact-modal {
+      padding: 32px 24px;
+      max-width: 100%;
+    }
+    
+    .contact-modal-title {
+      font-size: 28px;
+    }
+    
+    .contact-modal-subtitle {
+      font-size: 14px;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    
+    .checkbox-grid {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    
+    .contact-submit-btn {
+      font-size: 16px;
+      padding: 14px 28px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .contact-modal-overlay {
+      padding: 20px 16px;
+    }
+    
+    .contact-modal {
+      padding: 24px 20px;
+    }
+    
+    .contact-modal-title {
+      font-size: 24px;
+    }
   }
   
   @media (prefers-reduced-motion: reduce) { 
@@ -667,109 +680,109 @@
         </div>
       </div>
     </div>
-    
-    <!-- Floating Action Button -->
-    <button class="fab-button" id="fab-button" onclick="openContactModal()" aria-label="Get help">
-      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="fab-icon">
-        <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </button>
-    
-    <!-- Contact Form Modal -->
-    <div class="contact-modal" id="contact-modal">
-      <div class="contact-modal-content">
-        <button class="modal-close" onclick="closeContactModal()" aria-label="Close">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </button>
-        
-        <h2 class="modal-heading">How Can We Help?</h2>
-        <p class="modal-subheading">A few details and we'll come back with options and a quote. No call needed unless you want one.</p>
-        
-        <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Name <span class="required">*</span></label>
-              <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-              <label for="email">Work email <span class="required">*</span></label>
-              <input type="email" id="email" name="email" required>
-            </div>
-          </div>
-          
-          <div class="form-row">
-            <div class="form-group">
-              <label for="organization">Organization <span class="required">*</span></label>
-              <input type="text" id="organization" name="organization" required>
-            </div>
-            <div class="form-group">
-              <label for="people">People to train <span class="required">*</span></label>
-              <select id="people" name="people" required>
-                <option value="">Choose a size</option>
-                <option value="1-50">1-50</option>
-                <option value="51-200">51-200</option>
-                <option value="201-500">201-500</option>
-                <option value="501-1000">501-1000</option>
-                <option value="1000+">1000+</option>
-              </select>
-            </div>
-          </div>
-          
-          <div class="form-group">
-            <label>What are you interested in? <span class="optional">(optional)</span></label>
-            <div class="checkbox-grid">
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="harassment">
-                <span>Harassment prevention</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="violence">
-                <span>Workplace violence prevention</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="guardian">
-                <span>Guardian Suite (the full platform)</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="osha">
-                <span>OSHA and workplace safety</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="cybersecurity">
-                <span>Cybersecurity awareness</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="healthcare">
-                <span>Healthcare training</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="leadership">
-                <span>Leadership and professional skills</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="custom">
-                <span>Custom training</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" name="interest" value="other">
-                <span>Something else</span>
-              </label>
-            </div>
-          </div>
-          
-          <div class="form-group">
-            <label for="message">Message <span class="required">*</span></label>
-            <textarea id="message" name="message" rows="4" placeholder="Which states or countries your people are in, when training is due, the LMS you use, anything else." required></textarea>
-          </div>
-          
-          <button type="submit" class="form-submit">Send</button>
-        </form>
-      </div>
-    </div>
   </div>
 </section>
+
+<!-- Contact Form Modal -->
+<div class="contact-modal-overlay" id="contact-modal-overlay">
+  <div class="contact-modal" id="contact-modal">
+    <button class="contact-modal-close" onclick="closeContactModal()" aria-label="Close modal">&times;</button>
+    
+    <h2 class="contact-modal-title">How Can We Help?</h2>
+    <p class="contact-modal-subtitle">A few details and we'll come back with options and a quote. No call needed unless you want one.</p>
+    
+    <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="contact-name">Name <span class="required">*</span></label>
+          <input type="text" id="contact-name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="contact-email">Work email <span class="required">*</span></label>
+          <input type="email" id="contact-email" name="email" required>
+        </div>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label for="contact-organization">Organization <span class="required">*</span></label>
+          <input type="text" id="contact-organization" name="organization" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="contact-people">People to train <span class="required">*</span></label>
+          <select id="contact-people" name="people" required>
+            <option value="">Choose a size</option>
+            <option value="1-50">1-50 people</option>
+            <option value="51-200">51-200 people</option>
+            <option value="201-500">201-500 people</option>
+            <option value="501-1000">501-1,000 people</option>
+            <option value="1001+">1,001+ people</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="form-group-full">
+        <label>What are you interested in? <span class="optional">(optional)</span></label>
+        <div class="checkbox-grid">
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="harassment">
+            <span>Harassment prevention</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="violence">
+            <span>Workplace violence prevention</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="guardian">
+            <span>Guardian Suite (the full platform)</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="osha">
+            <span>OSHA and workplace safety</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="cybersecurity">
+            <span>Cybersecurity awareness</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="healthcare">
+            <span>Healthcare training</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="leadership">
+            <span>Leadership and professional skills</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="custom">
+            <span>Custom training</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="interest" value="else">
+            <span>Something else</span>
+          </label>
+        </div>
+      </div>
+      
+      <div class="form-group-full">
+        <label for="contact-message">Message <span class="required">*</span></label>
+        <textarea id="contact-message" name="message" rows="4" placeholder="Which states or countries your people are in, when training is due, the LMS you use, anything else." required></textarea>
+      </div>
+      
+      <button type="submit" class="contact-submit-btn">Send</button>
+    </form>
+    
+    <div class="form-success-message" id="form-success-message">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#48BC97" opacity="0.2"/>
+        <path d="M20 32L28 40L44 24" stroke="#48BC97" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3>Thank you for reaching out!</h3>
+      <p>We'll review your message and get back to you shortly with options and a quote.</p>
+    </div>
+  </div>
+</div>
 
 <script>
 /* WILL Interactive — Behavioral Gap hero engine
@@ -1505,22 +1518,90 @@
     }, 300);
   }
   
-  // Search submission handler
+  // Search submission handler - opens contact modal
   function submitSearch() {
-    var input = document.getElementById('ian-search-input');
-    var query = input.value.trim();
+    openContactModal();
+  }
+  
+  // Open contact modal
+  function openContactModal() {
+    var overlay = document.getElementById('contact-modal-overlay');
+    if (overlay) {
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+  }
+  
+  // Close contact modal
+  function closeContactModal() {
+    var overlay = document.getElementById('contact-modal-overlay');
+    if (overlay) {
+      overlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  }
+  
+  // Close modal on overlay click
+  document.addEventListener('DOMContentLoaded', function() {
+    var overlay = document.getElementById('contact-modal-overlay');
+    if (overlay) {
+      overlay.addEventListener('click', function(e) {
+        if (e.target === overlay) {
+          closeContactModal();
+        }
+      });
+    }
     
-    if (query) {
-      // For now, redirect to catalog with search query
-      // You can customize this to your actual search endpoint
-      window.open('https://www.willinteractive.com/catalog?q=' + encodeURIComponent(query), '_blank');
-      
-      // Hide overlay after search
-      var overlay = document.getElementById('audience-overlay');
-      if (overlay) {
-        overlay.classList.add('hidden');
+    // Close modal on Escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeContactModal();
+      }
+    });
+  });
+  
+  // Handle form submission
+  function handleFormSubmit(event) {
+    event.preventDefault();
+    
+    var form = document.getElementById('contact-form');
+    var formData = new FormData(form);
+    var data = {};
+    
+    // Collect form data
+    for (var pair of formData.entries()) {
+      if (pair[0] === 'interest') {
+        if (!data.interests) data.interests = [];
+        data.interests.push(pair[1]);
+      } else {
+        data[pair[0]] = pair[1];
       }
     }
+    
+    console.log('Form submitted:', data);
+    
+    // Show success message
+    form.style.display = 'none';
+    var successMessage = document.getElementById('form-success-message');
+    successMessage.classList.add('active');
+    
+    // Reset form and close modal after 3 seconds
+    setTimeout(function() {
+      closeContactModal();
+      setTimeout(function() {
+        form.style.display = '';
+        successMessage.classList.remove('active');
+        form.reset();
+      }, 300);
+    }, 3000);
+    
+    // Here you would typically send the data to your server
+    // Example:
+    // fetch('/api/contact', {
+    //   method: 'POST',
+    //   headers: { 'Content-Type': 'application/json' },
+    //   body: JSON.stringify(data)
+    // });
   }
   
   // Allow Enter key to submit search
@@ -1564,66 +1645,6 @@
   // Make functions globally accessible
   window.selectAudience = selectAudience;
   window.submitSearch = submitSearch;
-  
-  // Contact Modal Functions
-  function openContactModal() {
-    var modal = document.getElementById('contact-modal');
-    if (modal) {
-      modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-    }
-  }
-  
-  function closeContactModal() {
-    var modal = document.getElementById('contact-modal');
-    if (modal) {
-      modal.classList.remove('active');
-      document.body.style.overflow = '';
-    }
-  }
-  
-  function handleFormSubmit(event) {
-    event.preventDefault();
-    
-    // Get form data
-    var formData = new FormData(event.target);
-    var data = {};
-    formData.forEach(function(value, key) {
-      if (data[key]) {
-        if (Array.isArray(data[key])) {
-          data[key].push(value);
-        } else {
-          data[key] = [data[key], value];
-        }
-      } else {
-        data[key] = value;
-      }
-    });
-    
-    console.log('Form submitted:', data);
-    
-    // Here you would typically send the data to your backend
-    // For now, just show a success message and close modal
-    alert('Thank you! We\'ll be in touch soon with options and a quote.');
-    closeContactModal();
-    event.target.reset();
-  }
-  
-  // Close modal on ESC key
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-      closeContactModal();
-    }
-  });
-  
-  // Close modal on background click
-  document.getElementById('contact-modal').addEventListener('click', function(e) {
-    if (e.target === this) {
-      closeContactModal();
-    }
-  });
-  
-  // Make modal functions globally accessible
   window.openContactModal = openContactModal;
   window.closeContactModal = closeContactModal;
   window.handleFormSubmit = handleFormSubmit;

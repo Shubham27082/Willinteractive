@@ -1,0 +1,355 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    WILL INTERACTIVE PROJECT STRUCTURE
+                        Current vs. Required State
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                            CURRENT STATE (EXISTS)                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃                    SECTION 1: HERO ANIMATION                        ┃
+    ┃                      #hero (240vh scroll)                           ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                                                                      ┃
+    ┃    🌙 NIGHT (Navy #0E0B22)                                          ┃
+    ┃         ↓ Scroll down                                               ┃
+    ┃    [KNOWING] ←─── GAP ───→ [DOING]                                 ┃
+    ┃         ↓ Platforms close                                           ┃
+    ┃    [KNOWING ══ DOING]                                               ┃
+    ┃         ↓                                                            ┃
+    ┃    ☀️ DAYLIGHT (Warm #FFFDF8)                                       ┃
+    ┃                                                                      ┃
+    ┃  Buttons:                                                            ┃
+    ┃  🔵 Request a leadership pilot → Diagnostic                         ┃
+    ┃  ⚪ Explore our training → Catalog                                  ┃
+    ┃                                                                      ┃
+    ┃  Performance: ✅ Optimized (240vh, 60fps, GPU accelerated)         ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                                    ↓
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃              SECTION 2: PLACEHOLDER (TO BE REMOVED)                 ┃
+    ┃                        #pilot (.after)                              ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                                                                      ┃
+    ┃         "Next section of the homepage goes here."                   ┃
+    ┃                                                                      ┃
+    ┃  Status: ⚠️  Should be removed                                      ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                                    ↓
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃         SECTION 3: USER IDENTIFICATION #1 (First Choice)            ┃
+    ┃                      #user-identify                                 ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                                                                      ┃
+    ┃            "How do you identify yourself?"                          ┃
+    ┃       Choose your path to discover solutions tailored for you       ┃
+    ┃                                                                      ┃
+    ┃    ┌────────────────────────┐    ┌────────────────────────┐       ┃
+    ┃    │  👔 C-SUITE / CXO     │    │   📚 L&D / OTHERS     │       ┃
+    ┃    │                        │    │                        │       ┃
+    ┃    │  For senior executives │    │  For Learning and Dev. │       ┃
+    ┃    │  looking to understand │    │  professionals and     │       ┃
+    ┃    │  organizational gaps   │    │  other visitors        │       ┃
+    ┃    │                        │    │                        │       ┃
+    ┃    │  Explore Diagnostics → │    │  Explore Catalogue →   │       ┃
+    ┃    │  Links to:             │    │  Links to:             │       ┃
+    ┃    │  #csuite-journey ⚠️    │    │  #lnd-journey ⚠️       │       ┃
+    ┃    └────────────────────────┘    └────────────────────────┘       ┃
+    ┃                                                                      ┃
+    ┃  Status: ✅ Structure complete, but target sections missing         ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                                    ↓
+                              ⚠️  DEAD END ⚠️
+                (Links point to sections that don't exist)
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           REQUIRED STATE (Target)                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃                    SECTION 1: HERO ANIMATION                        ┃
+    ┃                      #hero (240vh scroll)                           ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                        [Same as current]                            ┃
+    ┃                      ✅ Already optimized                           ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                                    ↓
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃         SECTION 2: USER IDENTIFICATION #1 (First Choice)            ┃
+    ┃                      #user-identify                                 ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                        [Same as current]                            ┃
+    ┃                      ✅ Already complete                            ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+           │                                            │
+           │ Click C-Suite card                        │ Click L&D card
+           │ (smooth scroll to anchor)                 │ (smooth scroll to anchor)
+           ↓                                            ↓
+    ┌──────────────────────────┐              ┌──────────────────────────┐
+    │  🆕 TO BE IMPLEMENTED    │              │  🆕 TO BE IMPLEMENTED    │
+    └──────────────────────────┘              └──────────────────────────┘
+
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃  SECTION 3A: C-SUITE JOURNEY   ┃    ┃  SECTION 3B: L&D JOURNEY       ┃
+    ┃       #csuite-journey          ┃    ┃       #lnd-journey             ┃
+    ┃  ════════════════════════════  ┃    ┃  ════════════════════════════  ┃
+    ┃                                 ┃    ┃                                 ┃
+    ┃  🏷️  Badge:                     ┃    ┃  🏷️  Badge:                     ┃
+    ┃  "For C-Suite & CXO Leaders"   ┃    ┃  "For L&D Professionals"       ┃
+    ┃                                 ┃    ┃                                 ┃
+    ┃  📋 Headline:                   ┃    ┃  📋 Headline:                   ┃
+    ┃  "Understanding Your            ┃    ┃  "Explore Our Learning         ┃
+    ┃   Organizational Behavioral     ┃    ┃   Solutions"                   ┃
+    ┃   Gap"                          ┃    ┃                                 ┃
+    ┃                                 ┃    ┃  📝 Subheading:                 ┃
+    ┃  📝 Subheading:                 ┃    ┃  "Interactive training         ┃
+    ┃  "A comprehensive diagnostic   ┃    ┃   programs designed to close   ┃
+    ┃   approach to identify and     ┃    ┃   behavioral gaps"             ┃
+    ┃   close the gap"               ┃    ┃                                 ┃
+    ┃                                 ┃    ┃  🎯 Features (3 cards):         ┃
+    ┃  🎯 Features (3 cards):         ┃    ┃  ┌──────────────────────┐     ┃
+    ┃  ┌──────────────────────┐     ┃    ┃  │ ⚡ Interactive       │     ┃
+    ┃  │ ⚡ Rapid Assessment  │     ┃    ┃  │    Scenarios         │     ┃
+    ┃  │    Quick insights    │     ┃    ┃  │                      │     ┃
+    ┃  │                      │     ┃    ┃  │ 📊 Proven Results    │     ┃
+    ┃  │ 📊 Data-Driven       │     ┃    ┃  │    Backed by science │     ┃
+    ┃  │    Insights          │     ┃    ┃  │                      │     ┃
+    ┃  │                      │     ┃    ┃  │ 🚀 Scalable Delivery │     ┃
+    ┃  │ 🎯 Strategic         │     ┃    ┃  │    Enterprise-ready  │     ┃
+    ┃  │    Solutions         │     ┃    ┃  └──────────────────────┘     ┃
+    ┃  └──────────────────────┘     ┃    ┃                                 ┃
+    ┃                                 ┃    ┃  🔘 Primary CTA:                ┃
+    ┃  🔘 Primary CTA:                ┃    ┃  [Explore Our Training         ┃
+    ┃  [Request a Leadership Pilot]  ┃    ┃   Catalogue →]                 ┃
+    ┃  → access.willinteractive.com  ┃    ┃  → willinteractive.com/catalog ┃
+    ┃     /diagnostic                ┃    ┃                                 ┃
+    ┃                                 ┃    ┃  ⚪ Optional Secondary CTA:     ┃
+    ┃  ⚪ Optional Secondary CTA:     ┃    ┃  "Are you a senior executive?" ┃
+    ┃  "Looking for training          ┃    ┃  → Link to diagnostic          ┃
+    ┃   instead?"                     ┃    ┃                                 ┃
+    ┃  → Link to catalog              ┃    ┃  Background: Light teal        ┃
+    ┃                                 ┃    ┃  gradient (#F0FFF9)            ┃
+    ┃  Background: Light blue         ┃    ┃                                 ┃
+    ┃  gradient (#F0F7FF)             ┃    ┃  Estimated Effort: 2-3 hours   ┃
+    ┃                                 ┃    ┃  Priority: 🔴 HIGH              ┃
+    ┃  Estimated Effort: 2-3 hours   ┃    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+    ┃  Priority: 🔴 HIGH              ┃              │
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛              │
+                   │                                  │
+                   └──────────────┬───────────────────┘
+                                  ↓
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃  SECTION 4: USER IDENTIFICATION #2 (Final Conversion)               ┃
+    ┃                   #user-identify-bottom                             ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                                                                      ┃
+    ┃          "Ready to close your behavioral gap?"                      ┃
+    ┃               Select the path that's right for you                  ┃
+    ┃                                                                      ┃
+    ┃    ┌────────────────────────┐    ┌────────────────────────┐       ┃
+    ┃    │  👔 REQUEST DIAGNOSTIC │    │   📚 BROWSE CATALOGUE  │       ┃
+    ┃    │                        │    │                        │       ┃
+    ┃    │  Start your leadership │    │  Discover interactive  │       ┃
+    ┃    │  pilot and uncover     │    │  learning solutions    │       ┃
+    ┃    │  organizational        │    │  for your organization │       ┃
+    ┃    │  behavioral insights   │    │                        │       ┃
+    ┃    │                        │    │                        │       ┃
+    ┃    │  Get Started →         │    │  View Catalogue →      │       ┃
+    ┃    │  🔗 Direct external    │    │  🔗 Direct external    │       ┃
+    ┃    │  to diagnostic page    │    │  to catalog page       │       ┃
+    ┃    │  (target="_blank")     │    │  (target="_blank")     │       ┃
+    ┃    └────────────────────────┘    └────────────────────────┘       ┃
+    ┃                                                                      ┃
+    ┃  Background: Dark gradient (#18181A → #2A2A2E)                     ┃
+    ┃  Text: Light on dark                                                ┃
+    ┃  Cards: Compact/shorter than first identification section           ┃
+    ┃                                                                      ┃
+    ┃  Estimated Effort: 1-2 hours                                        ┃
+    ┃  Priority: 🔴 HIGH                                                  ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+                                    ↓
+    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+    ┃                    SECTION 5: FOOTER (Optional)                     ┃
+    ┃  ═══════════════════════════════════════════════════════════════   ┃
+    ┃                                                                      ┃
+    ┃    Logo | Company Info | Links | Social | Contact                  ┃
+    ┃                                                                      ┃
+    ┃  Estimated Effort: 1 hour                                           ┃
+    ┃  Priority: 🟡 MEDIUM                                                ┃
+    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                            IMPLEMENTATION SUMMARY
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           WHAT NEEDS TO BE DONE                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  🔴 HIGH PRIORITY (Must Have - Week 1)
+  ════════════════════════════════════════════════════════════════════════════
+  
+  1. ❌ Create C-Suite Journey Section (#csuite-journey)
+     - HTML structure + CSS styling
+     - 3 feature cards with icons
+     - Primary CTA button
+     - Light blue gradient background
+     - Estimated: 2-3 hours
+  
+  2. ❌ Create L&D Journey Section (#lnd-journey)
+     - HTML structure + CSS styling
+     - 3 feature cards with icons
+     - Primary CTA button
+     - Light teal gradient background
+     - Estimated: 2-3 hours
+  
+  3. ❌ Create Second User Identification Section (#user-identify-bottom)
+     - Two cards with DIRECT external links
+     - Dark background theme
+     - Compact/shorter design
+     - Estimated: 1-2 hours
+  
+  🟡 MEDIUM PRIORITY (Should Have - Week 2)
+  ════════════════════════════════════════════════════════════════════════════
+  
+  4. ⚠️  Remove placeholder "after" section
+     - Delete or replace with meaningful content
+     - Estimated: 15 minutes
+  
+  5. ⚠️  Implement smooth scroll for anchor links
+     - Add CSS scroll-behavior
+     - Add scroll offset for sticky nav (if applicable)
+     - Estimated: 30 minutes
+  
+  6. ⚠️  Add cross-journey navigation (pending client decision)
+     - Option A: Secondary CTAs in journey sections
+     - Option B: Enhanced navigation bar
+     - Option C: Footer links only
+     - Estimated: 1-2 hours
+  
+  🟢 LOW PRIORITY (Nice to Have)
+  ════════════════════════════════════════════════════════════════════════════
+  
+  7. 📝 Add footer section
+     - Company info, links, social
+     - Estimated: 1 hour
+  
+  8. 🧪 Testing & QA
+     - Cross-browser testing
+     - Mobile responsiveness
+     - Accessibility audit
+     - Performance verification
+     - Estimated: 2-3 hours
+  
+  9. 📱 Mobile optimization refinement
+     - Fine-tune responsive breakpoints
+     - Test touch interactions
+     - Estimated: 1-2 hours
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                              TIME ESTIMATE                                   │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  Critical Path (Must complete):              5-8 hours
+  Important additions:                        2-4 hours
+  Nice to have + testing:                     3-6 hours
+  ────────────────────────────────────────────────────
+  TOTAL ESTIMATED TIME:                       10-18 hours
+  
+  Realistic Schedule:                         2 weeks
+  - Week 1: Journey sections + second identification
+  - Week 2: Polish, testing, refinement, deployment
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                       KEY TECHNICAL SPECIFICATIONS                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+  Colors:
+  ────────────────────────────────────────────────────────────────────────────
+  C-Suite Journey:     Light blue gradient  (#F0F7FF → #E8F3FC)
+  L&D Journey:         Light teal gradient  (#F0FFF9 → #E8FDF5)
+  Second ID Section:   Dark gradient        (#18181A → #2A2A2E)
+  
+  Layout:
+  ────────────────────────────────────────────────────────────────────────────
+  Max width:           1200px
+  Section padding:     80px (desktop), 60px (tablet), 40px (mobile)
+  Card grid:           3 columns → 1 column responsive
+  Feature cards:       min-width 320px
+  
+  Typography:
+  ────────────────────────────────────────────────────────────────────────────
+  Journey title:       56px / 800 weight / -1.5px letter-spacing
+  Journey subtitle:    22px / 400 weight
+  Feature title:       24px / 700 weight
+  Feature desc:        17px / 400 weight
+  
+  Transitions:
+  ────────────────────────────────────────────────────────────────────────────
+  Duration:            0.4s
+  Easing:              cubic-bezier(0.4, 0, 0.2, 1)
+  Hover transform:     translateY(-8px)
+  
+  Performance:
+  ────────────────────────────────────────────────────────────────────────────
+  Lazy load:           Intersection Observer (already implemented)
+  GPU acceleration:    transform: translateZ(0)
+  Contain:             layout style (for performance)
+  will-change:         Only on :hover states
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                             STATUS DASHBOARD
+═══════════════════════════════════════════════════════════════════════════════
+
+  Current Implementation Status:
+  
+  ✅ Hero animation                    [████████████████████] 100% COMPLETE
+  ✅ Performance optimizations         [████████████████████] 100% COMPLETE
+  ✅ User identification #1 (cards)    [████████████████████] 100% COMPLETE
+  ❌ C-Suite journey section           [░░░░░░░░░░░░░░░░░░░░]   0% TODO
+  ❌ L&D journey section               [░░░░░░░░░░░░░░░░░░░░]   0% TODO
+  ❌ User identification #2            [░░░░░░░░░░░░░░░░░░░░]   0% TODO
+  ⚠️  Content optimization             [████░░░░░░░░░░░░░░░░]  20% IN PROGRESS
+  ⚠️  Cross-journey navigation         [░░░░░░░░░░░░░░░░░░░░]   0% PENDING DECISION
+  
+  Overall Project Completion:          [█████████░░░░░░░░░░░]  45%
+  
+  Blocking Issues:                     3 missing sections (high priority)
+  Client Decisions Needed:             Cross-journey nav approach, content approval
+  External Dependencies:               None (all pages exist)
+  Risk Level:                          🟢 LOW (straightforward implementation)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+                            NEXT IMMEDIATE STEPS
+═══════════════════════════════════════════════════════════════════════════════
+
+  1. ✋ WAIT for client approval on:
+     - Proposed journey section content (headlines, features, copy)
+     - Cross-journey navigation approach (Option A/B/C)
+     - Footer requirement (yes/no)
+     - Icon/image assets (use inline SVG or provide files)
+  
+  2. 🚀 Once approved, START with:
+     - C-Suite Journey Section implementation
+     - Use proposed content as placeholder
+     - Create HTML structure first
+     - Add CSS styling
+     - Test smooth scroll behavior
+  
+  3. 📝 THEN continue with:
+     - L&D Journey Section (same process)
+     - Second User Identification Section
+     - Remove placeholder section
+     - Final testing and refinement
+
+═══════════════════════════════════════════════════════════════════════════════
+
+END OF VISUAL STRUCTURE DOCUMENT
+Version 1.0 | December 1, 2026

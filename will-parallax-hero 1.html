@@ -127,7 +127,7 @@
   
   .audience-buttons {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
     margin-bottom: 20px;
   }
@@ -250,7 +250,8 @@
     }
     
     .audience-buttons {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
   }
   
@@ -309,7 +310,7 @@
     }
     
     .audience-buttons {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: 1fr;
       gap: 8px;
       margin-bottom: 16px;
     }
@@ -378,11 +379,12 @@
     <!-- IAN Chatbot Overlay -->
     <div class="audience-overlay" id="audience-overlay">
       <div class="audience-box">
-        <h3 class="audience-heading">How do you identify yourself?</h3>
-        <p class="audience-subheading">Choose your path to discover solutions tailored for you</p>
+        <h3 class="audience-heading">Which role fits you best?</h3>
+        <p class="audience-subheading">Choose your role to see solutions tailored for you.</p>
         <div class="audience-buttons">
           <button class="audience-btn" data-type="csuite" onclick="selectAudience('csuite')">C-Suite / CXO</button>
-          <button class="audience-btn" data-type="lnd" onclick="selectAudience('lnd')">L&D Professional</button>
+          <button class="audience-btn" data-type="lnd" onclick="selectAudience('lnd')">L&D / HR Function</button>
+          <button class="audience-btn" data-type="lms" onclick="selectAudience('lms')">LMS</button>
         </div>
         <div class="ian-search-container">
           <input type="text" class="ian-search" placeholder="Ask me anything — a problem, a page, or a question" id="ian-search-input">
@@ -1116,7 +1118,8 @@
     // Route to appropriate page based on selection
     var routes = {
       'csuite': 'https://www.willinteractive.com/risk',
-      'lnd': 'https://www.willinteractive.com/catalog'
+      'lnd': 'https://www.willinteractive.com/catalog',
+      'lms': 'https://www.willinteractive.com/lms'
     };
     
     // Open after a brief delay for visual feedback
